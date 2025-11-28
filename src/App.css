@@ -1,11 +1,11 @@
-/* General Page Styling */
+
 body {
   background: #f0f0f0;
   color: #000;
   font-family: Arial, sans-serif;
 }
 
-/* Header Bar */
+
 .header {
   display: flex;
   justify-content: center;
@@ -33,7 +33,7 @@ body {
   color: #000;
 }
 
-/* Center the Table PERFECTLY */
+
 .table-container {
   width: 100%;
   display: flex;
@@ -41,9 +41,9 @@ body {
   margin-top: 30px;
 }
 
-/* Student Table */
+
 .student-table {
-  width: 400px;  /* <<< This fixes your center problem */
+  width: 400px;  
   background: #ffffff;
   border-collapse: collapse;
   border: 2px solid #000;

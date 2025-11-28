@@ -1,0 +1,68 @@
+/* General Page Styling */
+body {
+  background: #f0f0f0;
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+
+/* Header Bar */
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  background: #ffffff;
+  border-bottom: 2px solid #000;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+}
+
+.nav-btn {
+  font-size: 20px;
+  padding: 5px 14px;
+  cursor: pointer;
+  background: #ffffff;
+  border: 2px solid #000;
+  border-radius: 5px;
+  color: #000;
+}
+
+/* Center the Table PERFECTLY */
+.table-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Student Table */
+.student-table {
+  width: 400px;  /* <<< This fixes your center problem */
+  background: #ffffff;
+  border-collapse: collapse;
+  border: 2px solid #000;
+  margin: 0 auto;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #000;
+  padding: 12px;
+  text-align: left;
+  color: #000;
+}
+
+.student-table th {
+  background: #dcdcdc;
+  font-size: 18px;
+}
+
+.student-table tr:nth-child(even) {
+  background: #f6f6f6;
+}
